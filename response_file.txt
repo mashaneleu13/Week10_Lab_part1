@@ -1,0 +1,24 @@
+#P1
+#1 WHAT IS THE PUPOSE OF THE APPLICATION
+#The purpose of the application is a to do list essentially where you can add, list, complete, and delete
+#tasks that you have assigned for yourself.
+
+#2 WHAT COMMANDS DOES IT SUPPORT
+#The application supports add, list, complete, delete, and exit commands. 
+
+#P2
+#MAIN_ENTRY_POINT
+# if __name__ == "__main__" is the entry point to the code 
+
+#Add a taks
+#def add_task is what is responsible for adding a task 
+
+#LIST_TASK
+#def list_task is responsible for listing tasks 
+
+#Data_storage
+# FILE_NAME="task.json" is responsible for data storage the functions are load_tasks and save_tasks
+
+#prints
+#The def_main has multiple commands responsible for printing pretty much all of the ifs and elif commands
+
